@@ -1,0 +1,20 @@
+.chart {
+  height: 200px;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  padding-top: 20px;
+}
+.group { flex: 1; display: flex; gap: 2px; align-items: flex-end; }
+.barRevenue, .barExpense {
+  flex: 1;
+  border-radius: 4px 4px 0 0;
+  transition: all 0.5s cubic-bezier(0.34,1.56,0.64,1);
+  cursor: pointer;
+}
+.barRevenue:hover, .barExpense:hover { filter: brightness(1.15); }
+.barRevenue { background: var(--accent); }
+.barExpense { background: rgba(45,31,255,0.2); }
+.xLabels { display: flex; gap: 6px; margin-top: 8px; }
+.xLabel { flex: 1; text-align: center; font-size: 10px; color: var(--muted); font-family: var(--mono); }
+.loading { display: flex; align-items: center; justify-content: center; height: 200px; color: var(--muted); font-size: 14px; }

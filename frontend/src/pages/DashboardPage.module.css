@@ -1,0 +1,95 @@
+.layout { display: flex; min-height: 100vh; }
+
+.main { margin-left: 240px; padding: 32px 36px; flex: 1; }
+
+/* ── Topbar ── */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+.pageTitle { font-size: 26px; font-weight: 800; letter-spacing: -0.4px; }
+.pageSub   { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.topbarRight { display: flex; gap: 10px; align-items: center; }
+.timeBadge {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-size: 12px;
+  font-family: var(--mono);
+  color: var(--muted);
+}
+.refreshBtn {
+  background: var(--accent);
+  border: none; border-radius: 9px;
+  padding: 8px 16px;
+  color: #fff;
+  font-family: var(--font);
+  font-size: 13px; font-weight: 700;
+  cursor: pointer; transition: all 0.2s;
+}
+.refreshBtn:hover { background: #1a0fff; }
+
+/* ── KPI Grid ── */
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.kpiSkeleton {
+  height: 160px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  animation: shimmer 1.5s infinite;
+}
+@keyframes shimmer {
+  0%,100% { opacity: 1; }
+  50%      { opacity: 0.5; }
+}
+
+/* ── Charts Grid ── */
+.chartsGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.bottomGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.chartCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+.chartHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.chartTitle { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
+.chartSub   { font-size: 12px; color: var(--muted); }
+.legend     { display: flex; gap: 14px; }
+.legendItem { display: flex; align-items: center; gap: 5px; font-size: 12px; color: var(--muted); }
+.legendDot  { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+
+.lineWrap { height: 160px; position: relative; }
+
+/* ── Responsive ── */
+@media (max-width: 1200px) {
+  .kpiGrid    { grid-template-columns: repeat(2, 1fr); }
+  .chartsGrid { grid-template-columns: 1fr; }
+  .bottomGrid { grid-template-columns: 1fr; }
+}
+@media (max-width: 768px) {
+  .main { margin-left: 0; padding: 20px 16px; }
+}

@@ -1,0 +1,24 @@
+.table { width: 100%; border-collapse: collapse; }
+.table th {
+  text-align: left;
+  font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.8px;
+  color: var(--muted);
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--border);
+}
+.table td {
+  padding: 12px 0;
+  font-size: 13px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+.table tr:last-child td { border-bottom: none; }
+.nameCell { display: flex; align-items: center; gap: 8px; }
+.dot { width: 8px; height: 8px; border-radius: 2px; flex-shrink: 0; }
+.barWrap  { display: flex; align-items: center; gap: 8px; }
+.barBg    { flex: 1; height: 6px; background: var(--bg); border-radius: 3px; overflow: hidden; }
+.barFill  { height: 100%; border-radius: 3px; transition: width 0.8s ease; }
+.salesNum { font-size: 11px; color: var(--muted); font-family: var(--mono); width: 36px; flex-shrink: 0; }
+.chip     { font-family: var(--mono); font-size: 12px; font-weight: 500; color: var(--accent); }
+.loading  { display: flex; align-items: center; justify-content: center; height: 160px; color: var(--muted); font-size: 14px; }
